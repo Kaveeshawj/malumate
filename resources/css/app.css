@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --color-primary-dark: #0B1E3D;
+    --color-primary-blue: #1E65B5;
+    --color-accent-blue: #34B2E4;
+    --color-accent-green: #2E9B4A;
+    --font-sans: 'Noto Sans Sinhala', ui-sans-serif, system-ui, sans-serif;
+    --font-sinhala: 'Noto Sans Sinhala', ui-sans-serif, system-ui, sans-serif;
+}
